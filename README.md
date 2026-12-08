@@ -1,5 +1,5 @@
 # 💫 About Me:
-currently working on personal projects and some proof-of-concepts<br>looking to collaborate on anything, i want some business experience<br>learning mostly frontend, Linux and agentic coding<br>i'm also an Economics student, with experience with Rstudio
+currently working on personal projects and some proof-of-concepts<br>looking to collaborate on anything, i want some business experience<br>learning mostly frontend, Linux and agentic coding<br>i'm also an Economics student, with experience with Rstudio<br>I mostly commit from time to time bc i prefer to work in my machine
 
 
 # 💻 Tech Stack:
